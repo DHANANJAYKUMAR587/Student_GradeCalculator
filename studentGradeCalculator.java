@@ -34,7 +34,7 @@ public class studentGradeCalculator{
             grade="Fail";
         }
         System.out.println(".................Results...................");
-        System.out.println("Total Mark87s"+total);
+        System.out.println("Total Marks"+total);
         System.out.println("Percentage: "+percentage+"%");
         System.out.println("Grade: "+ grade);
         sc.close();
